@@ -1,0 +1,7 @@
+T_years,ZeroRate,Rate_Type,Compounding
+1.0,0.01944158,zero,cont
+2.0,0.01990824,zero,cont
+5.0,0.02273388,zero,cont
+10.0,0.02778674,zero,cont
+20.0,0.03247422,zero,cont
+30.0,0.03232276,zero,cont
